@@ -1,0 +1,22 @@
+# IDEs y Editores
+.idea/
+.vscode/
+*.iml
+.classpath
+.project
+.settings/
+
+# Archivos de compilación y salida (Build)
+/bin/
+/target/
+build/
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Archivos sensibles (nunca subir esto)
+.env
